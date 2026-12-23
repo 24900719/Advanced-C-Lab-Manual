@@ -14,7 +14,8 @@ To write a C program to display stack elements using linked list.
 ### Program:
 
 ```
-#include <stdio.h>
+
+#include<stdio.h>
 #include <stdlib.h>
 struct Node   
 {  
